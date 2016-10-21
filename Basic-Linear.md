@@ -4,4 +4,4 @@ The following equation is a general equation that can be modified to represent m
 
 ## Partial differential expression
 
-![PDE lin O(h<sup>2</sup>)](http://mathurl.com/hs52cgb)
+!(http://mathurl.com/hs52cgb)
