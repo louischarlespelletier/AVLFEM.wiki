@@ -1,4 +1,4 @@
-The Handbooks are the wiki pages dedicated to documenting the methods and theory driving AVL_FEM.
+The Handbooks are wiki pages dedicated to documenting the methods and theory driving AVL_FEM.
 
 ## File formats
 
