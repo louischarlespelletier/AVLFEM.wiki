@@ -2,7 +2,7 @@
 
 The page you're looking for is not ready yet.
 
-Enjoy this random [xkcd comic](http://c.xkcd.com/random/comic/) while the team finishes what your looking for.
+Enjoy this [random xkcd](http://c.xkcd.com/random/comic/) comic while the team finishes what your looking for.
 
 > Reference
 ___
