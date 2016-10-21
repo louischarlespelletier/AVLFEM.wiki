@@ -2,6 +2,7 @@
 
 The page you're looking for is not ready yet.
 
-Enjoy this random [xkcd comic](http://xkcd.com/)
+Enjoy this random [xkcd comic](http://c.xkcd.com/random/comic/) while the team finishes what your looking for.
 
-![rand(xkcd)](http://c.xkcd.com/random/comic/)
+> Reference
+[xkcd.com](http://xkcd.com/)
