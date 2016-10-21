@@ -1,6 +1,5 @@
-# Available PDE
+# [Available PDE](https://github.com/louischarlespelletier/AVLFEM/wiki/Available-PDE)
 
-# Exemples
-[FEM basics (No Math)](https://github.com/louischarlespelletier/AVLFEM/wiki/FEM-Basics-(No-Math))
+# [Exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/Exemples)
 
 # Handbook
