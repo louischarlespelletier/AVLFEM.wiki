@@ -4,6 +4,4 @@
 # FEM Theory
 
 # Exemples
-[Practical]
-[Methods]
-[AVLFEM applications]
+[FEM basics (No Math)](https://github.com/louischarlespelletier/AVLFEM/wiki/FEM-Basics-(No-Math))
