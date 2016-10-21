@@ -1,2 +1,2 @@
 # Technical Exemples
-[FEM basics (no math)]()
+[FEM basics (No Math)](https://github.com/louischarlespelletier/AVLFEM/wiki/FEM-Basics-(No-Math))
