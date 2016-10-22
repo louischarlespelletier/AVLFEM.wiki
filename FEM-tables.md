@@ -24,6 +24,19 @@ The COOR table (for COORdinates) stores indexed values of every geometrical and 
 
 The NUMERotation table is used to give an id number to every discrete _u<sub>i</sub>_. This table allows to separate the points in the known vector (_U<sup>C</sup>_) and the unknown vector (_U<sup>I</sup>_). The id numbers (the _u<sub>n</sub>_ column bellow) refers to the id column of COOR. First the unknown points (_U<sup>I</sup>_) are assigned then the known points (_U<sup>C</sup>_) are assigned.
 
+|         numer_id          |     u<sub>n</sub>   |
+|---------------------------|---------------------|
+| u<sup>I</sup><sub>1</sub> | id<sub>COOR,1</sub> |
+| u<sup>I</sup><sub>2</sub> | id<sub>COOR,2</sub> |
+|           \:              |          \:         |
+|            .              |           .         |
+| u<sup>I</sup><sub>k</sub> | id<sub>COOR,k</sub> |
+| u<sup>C</sup><sub>1</sub> | id<sub>COOR,i</sub> |
+| u<sup>C</sup><sub>2</sub> | id<sub>COOR,j</sub> |
+|           \:              |          \:         |
+|            .              |           .         |
+| u<sup>C</sup><sub>n</sub> | id<sub>COOR,n</sub> |
+
 ># TO DO
 * NUMER table
 * CONNEC definition
