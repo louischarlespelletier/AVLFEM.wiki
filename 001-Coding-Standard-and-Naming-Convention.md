@@ -23,7 +23,7 @@ Every section should be preceded by a comment block defining it. The comments sh
 Description
 */
 ```
-### 1.002 Local variable declaration must always be done in the Declaration section
+### 1.002 Local variable declaration must always be done in the Declaration section.
 No function local variable should be done outside the declaration section. This include nested declaration like the following :
 `for(int i = 0; i<x; ++i)`
 
@@ -45,7 +45,7 @@ void Function()
 }
 ```
 
-### 1.007 Indentation will be of 2 spaces
+### 1.007 Indentation will be of 2 spaces.
 This will allow the code to not be too far on the right of the screen. Make sure the tabulation are made of space characters and not tabulation characters.
 
 In order to change the indentation in Code::Blocks, go to Settings->Editor...
@@ -69,28 +69,44 @@ A name may have to include a component number. Those numbers are listed in the t
 | 04            | Finite Element Solver      |
 | 05            | User Interface             |
 
+A name may also include a variable type. Those type are identified according the table below :
+
+| Identifier | Type          | Size (byte) |
+| :--------: |:-------------:| :---------: |
+| I4         | int           | 4           |
+| F4         | float         | 4           |
+| F8         | double        | 8           |
+| C1         | char          | 1           |
+| L1         | unsigned char | 1           |
+| L4         | unsigned long | 4           |
+
 ## Class and Function name
 
 ### 3.001 Every class or function name should be in Camel-Case.
 Note that no underscore are allowed.
 
-### 3.002 No special characters are allowed
+### 3.002 No special characters are allowed.
 The only characters allowed are alphanumerical characters.
 
 ### 3.003 Public function must respect the general format.
 The general format goes as follow.
-`AvlfemCoordTable01CreateTable`
+`AvlfemCoordTable01CreateTableI4`
 
-| Avlfem       | CoordTable | 01               | CreateTable   |
-| :----------: | :--------: | :--------------: | :-----------: |
-| Product Name | AssetName  | Component Number | Function Name |
-
-### 
+| Avlfem       | CoordTable | 01               | CreateTable   | I4            |
+| :----------: | :--------: | :--------------: | :-----------: | :-----------: |
+| Product Name | Asset Name | Component Number | Function Name | Function type |
 
 ## Variable name
 
-### 4.001 Every variable name should be in lowercase, separated by underscore
+### 4.001 Every variable name should be in lowercase, separated by underscore.
 
-## File name
+### 4.002 No special characters are allowed.
+The only characters allowed are alphanumerical characters.
 
-## Asset name
+### 3.003 Public variable must respect the general format.
+The general format goes as follow.
+`int avlfem_coord_table_01_index_i4`
+
+| avlfem       | coord_table | 01               | index         | i4            |
+| :----------: | :---------: | :--------------: | :-----------: | :-----------: |
+| Product Name | Asset Name  | Component Number | Variable Name | Variable type |
