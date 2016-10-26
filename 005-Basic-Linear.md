@@ -1,6 +1,6 @@
 # Basic linear equation O<sup>2</sup>
 
-The following equation is a general equation that can be modified to represent multiple physical phenomena. The [exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/Exemples) section covers how to use this template in AVLFEM.
+The following equation is a general equation that can be modified to represent multiple physical phenomena. The [exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/003-Exemples) section covers how to use this template in AVLFEM.
 
 ## Partial differential expression
 
