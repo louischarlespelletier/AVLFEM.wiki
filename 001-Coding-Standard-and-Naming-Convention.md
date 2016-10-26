@@ -58,14 +58,34 @@ _To be completed by visim3._
 
 # Naming Convention
 
+A name may have to include a component number. Those numbers are listed in the table below :
+
+| Number        | Component                  |
+| :-----------: |:--------------------------:|
+| 00            | General/Project Management |
+| 01            | Data Management            |
+| 02            | Mesher                     |
+| 03            | General Physics            |
+| 04            | Finite Element Solver      |
+| 05            | User Interface             |
+
 ## Class and Function name
 
 ### 3.001 Every class or function name should be in Camel-Case.
 Note that no underscore are allowed.
 
 ### 3.002 No special characters are allowed
+The only characters allowed are alphanumerical characters.
 
-###
+### 3.003 Public function must respect the general format.
+The general format goes as follow.
+`AvlfemCoordTable01CreateTable`
+
+| Avlfem       | CoordTable | 01               | CreateTable   |
+| :----------: | :--------: | :--------------: | :-----------: |
+| Product Name | AssetName  | Component Number | Function Name |
+
+### 
 
 ## Variable name
 
