@@ -2,13 +2,13 @@ The Handbooks are wiki pages dedicated to documenting the methods and theory dri
 
 ## File formats
 
-[.STEP file format](https://github.com/louischarlespelletier/AVLFEM/wiki/.STEP-File-Format)
+[.STEP file format](https://github.com/louischarlespelletier/AVLFEM/wiki/009-.STEP-File-Format)
 
 ## FEM tools
 
-[Tables](https://github.com/louischarlespelletier/AVLFEM/wiki/FEM-tables)
+[Tables](https://github.com/louischarlespelletier/AVLFEM/wiki/007-FEM-tables)
 
 ## Meshing
 
-[Tables](https://github.com/louischarlespelletier/AVLFEM/wiki/Work-in-progress)   
-[TransFinite](https://github.com/louischarlespelletier/AVLFEM/wiki/Work-in-progress)
+[Tables](https://github.com/louischarlespelletier/AVLFEM/wiki/999-Work-in-progress)   
+[TransFinite](https://github.com/louischarlespelletier/AVLFEM/wiki/999-Work-in-progress)
