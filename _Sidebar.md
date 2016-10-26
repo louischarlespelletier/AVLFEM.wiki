@@ -1,5 +1,7 @@
-# [Available PDE](https://github.com/louischarlespelletier/AVLFEM/wiki/Available-PDE)
+# [Coding Standard](https://github.com/louischarlespelletier/AVLFEM/wiki/001-Coding-Standard-and-Naming-Convention)
 
-# [Exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/Exemples)
+# [Available PDE](https://github.com/louischarlespelletier/AVLFEM/wiki/002-Available-PDE)
 
-# [Handbooks](https://github.com/louischarlespelletier/AVLFEM/wiki/Handbooks)
+# [Exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/003-Exemples)
+
+# [Handbooks](https://github.com/louischarlespelletier/AVLFEM/wiki/004-Handbooks)
