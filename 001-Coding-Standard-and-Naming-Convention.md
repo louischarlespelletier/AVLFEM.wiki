@@ -69,7 +69,7 @@ A name may have to include a component number. Those numbers are listed in the t
 | 04            | Finite Element Solver      |
 | 05            | User Interface             |
 
-A name may also include a variable type. Those type are identified according the table below :
+A name may also include a data type. Those types are identified according the table below :
 
 | Identifier | Type          | Size (byte) |
 | :--------: |:-------------:| :---------: |
