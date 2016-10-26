@@ -99,6 +99,7 @@ The general format goes as follow.
 ## Variable name
 
 ### 4.001 Every variable name should be in lowercase, separated by underscore.
+Note that underscore are mandatory to separate each word.
 
 ### 4.002 No special characters are allowed.
 The only characters allowed are alphanumerical characters.
