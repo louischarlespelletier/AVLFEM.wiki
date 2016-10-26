@@ -1,0 +1,75 @@
+# Introduction
+
+These coding standards and the naming convention are to be used at all time during the development of AVLFEM. The code should be validated against it during code reviews in order to be valid and for a coding task to be considered reviewed.
+
+# Coding Standard
+
+The two official development languages to be used are C++ and Python. Any other language must be approved by the whole team and must only be used if absolutely necessary.
+
+In order to help referencing to this standard during reviews, the standard will be numerated.
+
+## C++ Standard
+
+### 1.001 All functions should be separated into 4 sections.
+All function have to be separated in the following sections :
+* Declaration
+* Input
+* Process
+* Output
+
+Every section should be preceded by a comment block defining it. The comments should be the following.
+```
+/* Section Title (Input, Process or Output) - Function Name
+Description
+*/
+```
+### 1.002 Local variable declaration must always be done in the Declaration section
+No function local variable should be done outside the declaration section. This include nested declaration like the following :
+`for(int i = 0; i<x; ++i)`
+
+### 1.003 Variables should always be defined when declared.
+This is done in order to prevent instability as some compiler do not clear a variable if no value have been entered. If the initial value is not known, a variable should be declared as `0`.
+
+### 1.004 Pointers should always be defined when declared.
+This is extremely important as this could cause unexpected behaviour that could lead to crashes. If the pointer value is not known at declaration, the value should be `nullptr`.
+
+### 1.005 Prefer using for loops over while loops.
+As classic for loop have a fixed number of iteration, the performance of the application will be more stable. This will also simplify readability and re-usability of the code.
+
+### 1.006 Curly braces should always be on their own line.
+In order to keep the code as clear as possible and to keep a consistency through the whole code, the curly braces will always be alone on an individual line, like the following example :
+```
+void Function()
+{
+  Foo;
+}
+```
+
+### 1.007 Indentation will be of 2 spaces
+This will allow the code to not be too far on the right of the screen. Make sure the tabulation are made of space characters and not tabulation characters.
+
+In order to change the indentation in Code::Blocks, go to Settings->Editor...
+Then, make sure you have the `Use TAB character` uncheck. Change the TAB size in spaces to 2.
+
+## Python Standard
+
+_To be completed by visim3._
+
+# Naming Convention
+
+## Class and Function name
+
+### 3.001 Every class or function name should be in Camel-Case.
+Note that no underscore are allowed.
+
+### 3.002 No special characters are allowed
+
+###
+
+## Variable name
+
+### 4.001 Every variable name should be in lowercase, separated by underscore
+
+## File name
+
+## Asset name
