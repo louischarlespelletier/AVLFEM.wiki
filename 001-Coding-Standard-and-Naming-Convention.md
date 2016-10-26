@@ -52,6 +52,15 @@ In order to change the indentation in Code::Blocks, go to Settings->Editor...
 Then, make sure you have the `Use TAB character` uncheck. Change the TAB size in spaces to 2.
 ![Code::Blocks Editor Menu](https://raw.githubusercontent.com/wiki/louischarlespelletier/AVLFEM/Attachments/001-Coding-Standard-and-Naming-Convention/Avlfem00Wiki001Img000.png)
 
+### 1.008 Every local function and variable should be declared in an associated header file.
+It is important that every declaration made outside of a function should be made in a header file to make sure that everything is declared first to the compiler to be available for further instructions.
+
+### 1.009 Every function should have a block description above it's signature in the header file.
+A description block should be included under every function prototype to describe the expected inputs and the expected output, as well as a brief overview of the process used.
+
+### 1.010 Constant value should be created via define statement in the header folder.
+Constant value should be implemented as follow : `#define CONST_VALUE_OF_5 5`
+
 ## Python Standard
 
 _To be completed by visim3._
@@ -99,15 +108,23 @@ The general format goes as follow.
 ## Variable name
 
 ### 4.001 Every variable name should be in lowercase, separated by underscore.
-Note that underscore are mandatory to separate each word.
+Note that underscores are mandatory to separate each word.
 
 ### 4.002 No special characters are allowed.
 The only characters allowed are alphanumerical characters.
 
-### 3.003 Public variable must respect the general format.
+### 4.003 Public variable must respect the general format.
 The general format goes as follow.
 `int avlfem_coord_table_01_index_i4`
 
 | avlfem       | coord_table | 01               | index         | i4            |
 | :----------: | :---------: | :--------------: | :-----------: | :-----------: |
 | Product Name | Asset Name  | Component Number | Variable Name | Variable type |
+
+## Constant name
+
+### 5.001 Every constant name should be in uppercase, separated by underscore.
+Note that underscores are mandatory to separate each word.
+
+### 5.002 No special characters are allowed.
+The only characters allowed are alphanumerical characters.
