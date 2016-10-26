@@ -50,7 +50,7 @@ This will allow the code to not be too far on the right of the screen. Make sure
 
 In order to change the indentation in Code::Blocks, go to Settings->Editor...
 Then, make sure you have the `Use TAB character` uncheck. Change the TAB size in spaces to 2.
-![Code::Blocks Editor Menu](https://raw.githubusercontent.com/wiki/louischarlespelletier/AVLFEM/Attachments/Coding-Standard-and-Naming-Convention/Avlfem00Wiki001Img000.png)
+![Code::Blocks Editor Menu](https://raw.githubusercontent.com/wiki/louischarlespelletier/AVLFEM/Attachments/001-Coding-Standard-and-Naming-Convention/Avlfem00Wiki001Img000.png)
 
 ## Python Standard
 
