@@ -24,7 +24,7 @@ Using the steady state heat distribution as follows.
 
 We are going to start by reducing the order of the PDE by using Hilbert space V which we assume containt a function v so as to verify the following statement.
 
-let http://mathurl.com/zmsxccv.png and http://mathurl.com/jk8zjsb.png
+let ![](http://mathurl.com/zmsxccv.png) and ![](http://mathurl.com/jk8zjsb.png)
 
 The order reduction will be applied by multiplying v to the heat equation and integrating over the domain as per the following result.
 
