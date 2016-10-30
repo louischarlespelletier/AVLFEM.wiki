@@ -34,6 +34,7 @@
 ## ELEM family
 
 > S<sub>gi</sub> denotes a geometric node.
+
 > S<sub>ci</sub> denotes a calculation node (non geometric).
 
 ### Triangular Elements
@@ -46,7 +47,6 @@
 |       :      |       :      |       :      |
 |       :      |       :      |       :      |
 
-> S<sub>gi</sub> denotes a geometric node.
 
 #### Quadratic<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
