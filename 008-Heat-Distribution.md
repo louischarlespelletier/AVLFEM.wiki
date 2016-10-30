@@ -1,5 +1,3 @@
-# Heat Distribution Exo
-
 The best way to explain how a PDE is solved using FEM is by doing a practical application. The classical steady state heat distribution over a square plate has been chosen for the following example. 
 
 # The Problem
@@ -17,20 +15,20 @@ We want to know the temperature (heat) distribution on the sink if a constant te
 Using the steady state heat distribution as follows.
 
 > ![HeatEquation](http://mathurl.com/jgj9x6m.png)
->> The equation above normally takes into acount time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we incourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
+>> The equation above normally takes into account time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we encourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
 
 !!! Warning !!! again math is going to get heavy from here.
 
 ## The variational formulation
 
-We are going to start by reducing the order of the PDE by using Hilbert space V which we assume containt a function v so as to verify the following statement.
+We are going to start by reducing the order of the PDE by using Hilbert space V which we assume contains a function v so as to verify the following statement.
 
 > let ![](http://mathurl.com/zmsxccv.png) and ![](http://mathurl.com/jk8zjsb.png)
 
 The order reduction will be applied by multiplying v to the heat equation and integrating over the domain as per the following result.
 
 > ![](http://mathurl.com/zwk9dt2.png)
->> This formulation is known as "Variationnal Formulation" or "Weak Formulation"
+>> This formulation is known as "Variational Formulation" or "Weak Formulation"
 
 ## Building the linear problem
 
@@ -47,13 +45,13 @@ To build this system we need a numerical approximation of T which is defined by 
 > ![](http://mathurl.com/jd9ybv7.png)
 >> Where n is the length of {T} and ![](http://mathurl.com/jlxzs5w.png) is a test function of V.
 
-By applying the Ritz method to the variationnal formulation we obtain the following result.
+By applying the Ritz method to the variational formulation we obtain the following result.
 
 > ![](http://mathurl.com/z6vtk9a.png)
 
 ### Element wise formulation
 
-You can use a wide variety of elements to divide the surface but th simplest formulation for this problem would be to use a linear element with a triangular surface. Basicaly it means we imply a linear expression of ![](http://mathurl.com/zrd6kdq.png). Therefore on a single element noted "K" we will use the elemental variationnal expression as follows.
+You can use a wide variety of elements to divide the surface but the simplest formulation for this problem would be to use a linear element with a triangular surface. Basically it means we imply a linear expression of ![](http://mathurl.com/zrd6kdq.png). Therefore on a single element noted "K" we will use the elemental variational expression as follows.
 
 > ![ElemVarEq](http://mathurl.com/zf3qe2d.png)
 >> Where S<sub>K</sub> is a secondary value as opposed to {F} the primary value of this problem. Noting that for our system F=0.
