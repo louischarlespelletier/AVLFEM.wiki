@@ -1,6 +1,6 @@
 # Build Tables
 
-> Inspired by course notes from <sup>[1](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+> Inspired by course notes<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
 ### Edges
 
@@ -38,7 +38,7 @@
 
 ### Triangular Elements
 
-#### Linear<sup>[2](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+#### Linear<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|
 |:------------:|:------------:|:------------:|
@@ -48,7 +48,7 @@
 
 > S<sub>gi</sub> denotes a geometric node.
 
-#### Quadratic<sup>[2](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+#### Quadratic<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>c1</sub>|S<sub>c2</sub>|S<sub>c3</sub>|
 |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
@@ -58,7 +58,7 @@
 
 ### Trapezoidal element
 
-#### Linear<sup>[2](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+#### Linear<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>g4</sub>|
 |:------------:|:------------:|:------------:|:------------:|
@@ -66,7 +66,7 @@
 |       :      |       :      |       :      |       :      |
 |       :      |       :      |       :      |       :      |
 
-#### Quadratic<sup>[2](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+#### Quadratic<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>g4</sub>|S<sub>c1</sub>|S<sub>c2</sub>|S<sub>c3</sub>|S<sub>c4</sub>|S<sub>c5</sub>|
 |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
