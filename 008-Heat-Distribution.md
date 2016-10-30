@@ -12,7 +12,7 @@ We want to know the temperature (heat) distribution on the sink if a constant te
 
 # The Heat Equation
 
-!!! Warning !!! There is a LOT of math involved in FEM so it's harder to understand without any. If you don't want any math you can skip to the next section.
+!!! Warning !!! There is a LOT of math involved in FEM so it's harder to understand without any. If you don't want any math you can skip to [the next section](https://github.com/louischarlespelletier/AVLFEM/wiki/).
 
 Using the steady state heat distribution as follows.
 
