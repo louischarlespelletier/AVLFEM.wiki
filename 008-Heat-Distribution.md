@@ -16,7 +16,8 @@ We want to know the temperature (heat) distribution on the sink if a constant te
 
 Using the steady state heat distribution as follows.
 
-![HeatEquation](http://mathurl.com/h9tdgw7.png)
+> ![HeatEquation](http://mathurl.com/jgj9x6m.png)
+>> The equation above normally takes into acount time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we incourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
 
 !!! Warning !!! again math is going to get heavy from here.
 
@@ -24,19 +25,50 @@ Using the steady state heat distribution as follows.
 
 We are going to start by reducing the order of the PDE by using Hilbert space V which we assume containt a function v so as to verify the following statement.
 
-let ![](http://mathurl.com/zmsxccv.png) and ![](http://mathurl.com/jk8zjsb.png)
+> let ![](http://mathurl.com/zmsxccv.png) and ![](http://mathurl.com/jk8zjsb.png)
 
 The order reduction will be applied by multiplying v to the heat equation and integrating over the domain as per the following result.
 
+> ![](http://mathurl.com/zwk9dt2.png)
+>> This formulation is known as "Variationnal Formulation" or "Weak Formulation"
 
+## Building the linear problem
+
+The way FEM solves a PDE is by assembling a linear system of equation out of the weak formulation. The form we are aiming for is the following.
+
+> ![](http://mathurl.com/jozppue.png)
+
+This system will give discrete values of T on the heat sink surface.
+
+### Discrete formulation
+
+To build this system we need a numerical approximation of T which is defined by the Ritz method as follows
+
+> ![](http://mathurl.com/jd9ybv7.png)
+>> Where n is the length of {T} and ![](http://mathurl.com/jlxzs5w.png) is a test function of V.
+
+By applying the Ritz method to the variationnal formulation we obtain the following result.
+
+> ![](http://mathurl.com/z6vtk9a.png)
+
+### Element wise formulation
+
+You can use a wide variety of elements to divide the surface but th simplest formulation for this problem would be to use a linear element with a triangular surface. Basicaly it means we imply a linear expression of ![](http://mathurl.com/zrd6kdq.png). Therefore on a single element noted "K" we will use the elemental variationnal expression as follows.
+
+> ![ElemVarEq](http://mathurl.com/zf3qe2d.png)
+>> Where S<sub>K</sub> is a secondary value as opposed to {F} the primary value of this problem. Noting that for our system F=0.
+
+
+
+[TO DO]
+* Element Fig
 
 # The mesh
 
 ![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/MeshExo.png)
 
-
-
 [TO DO]
-* Domain fig
-* Transcription
-* Revision
+* Tables
+* Assembling the linear system
+* Solving for {T} and {S}
+
