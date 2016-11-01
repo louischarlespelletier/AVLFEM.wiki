@@ -4,12 +4,17 @@
 
 ### Edges
 
+![EDGEfig](./Attachments/010-Mesh-Tables/EdgeFig.png)
+
 |S<sub>1</sub>|S<sub>2</sub>|E<sub>L</sub>|S<sub>L</sub>|E<sub>R</sub>|S<sub>R</sub>|
 |:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
 |      .      |      .      |      .      |      .      |      .      |      .      |
 |      :      |      :      |      :      |      :      |      :      |      :      |
 |      :      |      :      |      :      |      :      |      :      |      :      |
+
 ### Front
+
+![FRONTfig](./Attachments/010-Mesh-Tables/FrontFig.png)
 
 |Ed<sub>0</sub>|S<sub>1</sub>|S<sub>2</sub>|Ed<sub>-1</sub>|S<sub>-1</sub>|Ed<sub>+1</sub>|S<sub>+1</sub>|
 |:-----------:|:-----------:|:-------------:|:------------:|:-------------:|:------------:|:------------:|
