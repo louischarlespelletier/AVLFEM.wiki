@@ -22,9 +22,6 @@
 |      :      |      :      |       :       |       :      |       :       |      :       |      :       |
 |      :      |      :      |       :       |       :      |       :       |      :       |      :       |
 
-[TO DO]
-* Edge definition fig.
-* Front definition fig.
 
 # Output Tables
 
@@ -46,6 +43,8 @@
 
 #### Linear<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
+![TriLinfig](./Attachments/010-Mesh-Tables/LinTRI.png)
+
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|
 |:------------:|:------------:|:------------:|
 |       .      |       .      |       .      |
@@ -54,6 +53,8 @@
 
 
 #### Quadratic<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
+
+![TriQuadfig](./Attachments/010-Mesh-Tables/LinQUAD.png)
 
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>c1</sub>|S<sub>c2</sub>|S<sub>c3</sub>|
 |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
