@@ -66,6 +66,8 @@
 
 #### Linear<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
+![TriLinfig](./Attachments/010-Mesh-Tables/LinTRAP.png)
+
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>g4</sub>|
 |:------------:|:------------:|:------------:|:------------:|
 |       .      |       .      |       .      |       .      |
@@ -74,16 +76,14 @@
 
 #### Quadratic<sup>[ [2] ](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#references)</sup>
 
+![TrapQuadfig](./Attachments/010-Mesh-Tables/QuadTRAP.png)
+
 |S<sub>g1</sub>|S<sub>g2</sub>|S<sub>g3</sub>|S<sub>g4</sub>|S<sub>c1</sub>|S<sub>c2</sub>|S<sub>c3</sub>|S<sub>c4</sub>|S<sub>c5</sub>|
 |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 |       .      |       .      |       .      |       .      |       .      |       .      |       .      |       .      |       .      |
 |       :      |       :      |       :      |       :      |       :      |       :      |       :      |       :      |       :      |
 |       :      |       :      |       :      |       :      |       :      |       :      |       :      |       :      |       :      |
 
-[TO DO]
-* Create a fig for each element.
-* Add tables for specialized element accordingly.
-* Add figs for specialized elements.
 
 > # References
 
