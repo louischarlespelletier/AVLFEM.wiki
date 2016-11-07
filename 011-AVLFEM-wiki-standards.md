@@ -53,7 +53,7 @@ The prefered file format is .png file
 The figure folder should be named after the page for exemple this page would have the following folder.
 
 ```
-./AVLFEM.wiki/011-AVLFEM-wiki-standards/
+./AVLFEM.wiki/Attachments/011-AVLFEM-wiki-standards/
 ```
 
 # Code
