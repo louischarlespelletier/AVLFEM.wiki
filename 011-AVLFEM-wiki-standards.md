@@ -5,7 +5,7 @@ A very good wiki on the [GitHub markdown syntax](https://github.com/adam-p/markd
 
 # Standards on this page
  - [Referencing/citations](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#Referencing/Citation)
- - [Page names](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#Page-Name)
+ - [Page names](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#page-name)
  - [Figures](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#Figures)
  - [Code](https://github.com/louischarlespelletier/AVLFEM/wiki/999-Work-in-progress)
  - [Math](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#Math)
@@ -14,16 +14,16 @@ A very good wiki on the [GitHub markdown syntax](https://github.com/adam-p/markd
 # Referencing/Citation
 Authors rights are important so any information that was taken from an external source must be referenced to the reference section.
 
-The prefered style for referencing is IEEE citation guide line<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#References)</sup>
+The prefered style for referencing is IEEE citation guide line<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#references)</sup>
 
-A cited reference should be numbered inline with the following<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#References)</sup> numbering style. The code bellow explains how to get the required style/
+A cited reference should be numbered inline with the following<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/011-AVLFEM-wiki-standards#references)</sup> numbering style. The code bellow explains how to get the required style/
 
 
 ```
-{"citation"}<sup>[ [{num}] ](https://github.com/louischarlespelletier/AVLFEM/wiki/{YOUR PAGE}#References)</sup>
+{"citation"}<sup>[ [{num}] ](https://github.com/louischarlespelletier/AVLFEM/wiki/{YOUR PAGE}#references)</sup>
 ```
 
-Any wiki page using referenced citations should have a [References](https://github.com/louischarlespelletier/AVLFEM/wiki/{YOUR PAGE}#References) section containing all references. The code bellow shows how to get the required format.
+Any wiki page using referenced citations should have a [References](https://github.com/louischarlespelletier/AVLFEM/wiki/{YOUR PAGE}#references) section containing all references. The code bellow shows how to get the required format.
 
 
 ```
