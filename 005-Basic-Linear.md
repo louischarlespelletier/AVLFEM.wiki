@@ -4,7 +4,7 @@ The following equation is a general equation that can be modified to represent m
 
 ## Partial differential expression
 
-![PDE lin O(h2)](http://mathurl.com/jjrmluh.png)
+![PDE lin O(h2)](http://mathurl.com/jjrmluh.png)<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/{YOUR PAGE}#references)</sup>
 
 where the solution is given for variable _u_.
 
@@ -16,6 +16,6 @@ Normal functions _g(x,y)_ and _h(x,y)_ are Dirichlet (exact solution) and Neuman
 
 ![PDE lin O2 weak](http://mathurl.com/jjghnys.png)
 
->References
-___
-Steven Dufour, _Projet Automne 2015_, Cours MTH8207 Mathématique des éléments finis. [website](http://mth8207.mathappl.polymtl.ca/coordonnees.html)
+> # References
+> [1] 
+S. Dufour, "Projet Automne 2015", Cours MTH8207 Mathématique des éléments finis. [Online](http://mth8207.mathappl.polymtl.ca/coordonnees.html)
