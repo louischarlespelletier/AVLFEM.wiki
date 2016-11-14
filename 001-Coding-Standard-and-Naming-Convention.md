@@ -82,6 +82,7 @@ A name may also include a data type. Those types are identified according the ta
 
 | Identifier | Type          | Size (byte) |
 | :--------: |:-------------:| :---------: |
+| 00         | void          | 0           |
 | I4         | int           | 4           |
 | F4         | float         | 4           |
 | F8         | double        | 8           |

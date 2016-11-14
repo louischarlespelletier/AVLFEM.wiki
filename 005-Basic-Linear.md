@@ -2,9 +2,9 @@
 
 The following equation is a general equation that can be modified to represent multiple physical phenomena. The [exemples](https://github.com/louischarlespelletier/AVLFEM/wiki/003-Exemples) section covers how to use this template in AVLFEM.
 
-## Partial differential expression
+## Partial differential expression<sup>[ [1] ](https://github.com/louischarlespelletier/AVLFEM/wiki/005-Basic-Linear#references)</sup>
 
-![PDE lin O(h2)](http://mathurl.com/hs52cgb.png)
+![PDE lin O(h2)](http://mathurl.com/jjrmluh.png)
 
 where the solution is given for variable _u_.
 
@@ -16,6 +16,6 @@ Normal functions _g(x,y)_ and _h(x,y)_ are Dirichlet (exact solution) and Neuman
 
 ![PDE lin O2 weak](http://mathurl.com/jjghnys.png)
 
->References
-___
-Steven Dufour, _Projet Automne 2015_, Cours MTH8207 Mathématique des éléments finis. [website](http://mth8207.mathappl.polymtl.ca/coordonnees.html)
+> # References
+> [1] 
+S. Dufour, "Projet Automne 2015", Cours MTH8207 Mathématique des éléments finis. [Online](http://mth8207.mathappl.polymtl.ca/coordonnees.html)
