@@ -4,7 +4,7 @@ The following equation is a general equation that can be modified to represent m
 
 ## Partial differential expression
 
-![PDE lin O(h2)](http://mathurl.com/hs52cgb.png)
+![PDE lin O(h2)](http://mathurl.com/jjrmluh.png)
 
 where the solution is given for variable _u_.
 
