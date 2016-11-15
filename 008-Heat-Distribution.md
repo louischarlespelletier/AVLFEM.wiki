@@ -146,7 +146,6 @@ The ADRES table is an  updated ELEM table where the NUMER id are used instead of
 | 8        | 6  | 1  | 3  |
 
 > [TO DO]
-> * Tables
 > * Assembling the linear system
 > * Solving for {T} and {S}
 
