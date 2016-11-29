@@ -48,7 +48,7 @@ There is an array of tables that are needed for the rest of the method.
 
 This table stores all nodes.
 
->| Node id | X   | Y   |
+| Node id | X   | Y   |
  |:-------:|:---:|:---:|
  | 1       | 0.0 | 0.0 |
  | 2       | 0.5 | 0.0 |
@@ -59,14 +59,14 @@ This table stores all nodes.
  | 7       | 0.0 | 1.0 |
  | 8       | 0.0 | 0.5 |
  | 9       | 0.5 | 0.5 |
->> Here the Node id column has been added for clarity and is not a part of the standard table.
+> Here the Node id column has been added for clarity and is not a part of the standard table.
 
 ## The ELEM table
 
 This table stores every elements. The definition of an element is made by refering every geometrical composing that element.
 
 
->| ELEM id | S1 | S2 | S3 |
+| ELEM id | S1 | S2 | S3 |
  |:-------:|:--:|:--:|:--:|
  | 1       | 1  | 2  | 8  |
  | 2       | 2  | 3  | 4  |
@@ -76,9 +76,9 @@ This table stores every elements. The definition of an element is made by referi
  | 6       | 2  | 9  | 8  |
  | 7       | 2  | 4  | 9  |
  | 8       | 9  | 4  | 6  |
->> The table only needs 3 columns because we are using triangular element.
+> The table only needs 3 columns because we are using triangular element.
 
->> A *second* set of column would have been used to refer to the calculation node (e<sub>c</sub>).
+> A *second* set of column would have been used to refer to the calculation node (e<sub>c</sub>).
 
 ## The NUMER table
 
@@ -88,7 +88,7 @@ We will see later that solving basicly represents solving a linear system of equ
 
 First only the numbered nodes are assigned a new Node Id.
 
->| COOR id | NUMER id |
+| COOR id | NUMER id |
  |:-------:|:--------:|
  | 1       | -        |
  | 2       | -        |
@@ -102,7 +102,7 @@ First only the numbered nodes are assigned a new Node Id.
 
 After the known nodes are numbered.
 
->| COOR id | NUMER id |
+| COOR id | NUMER id |
  |:-------:|:--------:|
  | 1       | 7        |
  | 2       | 8        |
@@ -119,7 +119,7 @@ After the known nodes are numbered.
 The ADRES table is an  updated ELEM table where the NUMER id are used instead of the COOR id.
 
 
->| ADRES id | a1 | a2 | a3 |
+| ADRES id | a1 | a2 | a3 |
  |:--------:|:--:|:--:|:--:|
  | 1        | 7  | 8  | 5  |
  | 2        | 8  | 9  | 1  |
