@@ -16,7 +16,7 @@ We want to know the temperature (heat) distribution on the sink if a constant te
 As said earlier we want to know the temperature distibution on the cross section surface. The heat distribution equation gives us that as follows.
 
 > ![HeatEquation](http://mathurl.com/guozsg3.png)
-[//] : # -\vec{\nabla}\cdot{}(k\vec{\nabla}T)=0
+[//]: # -\vec{\nabla}\cdot{}(k\vec{\nabla}T)=0
 >> Where T is the temperature and k is the thermal conductivity of the heat sink.
 >>The equation above normally takes into account time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we encourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
 
