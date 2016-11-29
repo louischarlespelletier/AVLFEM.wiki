@@ -20,7 +20,115 @@ As said earlier we want to know the temperature distibution on the cross section
 
 >>The equation above normally takes into account time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we encourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
 
+Based on the problem stated above we can state the following.
 
+> ![Boudary condition](http://mathurl.com/z8vzj9x.png)
+>> These are whats know has *Boundary Condition*. There mathematical expression of what's happening around the heat sink cross section. 
+
+>> In leman terms t_<sub>0</sub> is the temperature at the bottom of the heat sink and q is basicly the heat flow from the sides to the air.
+
+## Why FEM at this point?
+
+Normaly PDE recquire FEM when the analytical solution is non-existant (full Navier-Stokes for exemple) or very difficult to find (time dependent heat distribution).
+
+In those case it's preferable to evaluate the numerical value on selected coordinates of the domain rather then having the complete mathematical solution. This is what FEM allows us to do.
+
+# Discretizing the domain.
+
+The first step is to review our domain and choose where we want to evaluate the temperature. These nodes will be used to build the mesh wich can be seen bellow.
+
+> ![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/MeshExo.png)
+>> The discrete domain
+
+>> values in brackets [] are nodes and values in parentese () are elements.
+
+There is an array of tables that are needed for the rest of the method.
+
+## The COOR table
+
+This table stores all nodes.
+
+>| Node id | X   | Y   |
+ |:-------:|:---:|:---:|
+ | 1       | 0.0 | 0.0 |
+ | 2       | 0.5 | 0.0 |
+ | 3       | 1.0 | 0.0 |
+ | 4       | 1.0 | 0.5 |
+ | 5       | 1.0 | 1.0 |
+ | 6       | 0.5 | 1.0 |
+ | 7       | 0.0 | 1.0 |
+ | 8       | 0.0 | 0.5 |
+ | 9       | 0.5 | 0.5 |
+>> Here the Node id column has been added for clarity and is not a part of the standard table.
+
+## The ELEM table
+
+This table stores every elements. The definition of an element is made by refering every geometrical composing that element.
+
+
+>| ELEM id | S1 | S2 | S3 |
+ |:-------:|:--:|:--:|:--:|
+ | 1       | 1  | 2  | 8  |
+ | 2       | 2  | 3  | 4  |
+ | 3       | 4  | 5  | 6  |
+ | 4       | 8  | 6  | 7  |
+ | 5       | 8  | 9  | 6  |
+ | 6       | 2  | 9  | 8  |
+ | 7       | 2  | 4  | 9  |
+ | 8       | 9  | 4  | 6  |
+>> The table only needs 3 columns because we are using triangular element.
+
+>> A *second* set of column would have been used to refer to the calculation node (e<sub>c</sub>).
+
+## The NUMER table
+
+This table is a bit uncommon but the AVLFEM team feels it's a usefull table.
+
+We will see later that solving basicly represents solving a linear system of equation. The NUMER table helps in saving time when solving the linear system.
+
+First only the numbered nodes are assigned a new Node Id.
+
+>| COOR id | NUMER id |
+ |:-------:|:--------:|
+ | 1       | -        |
+ | 2       | -        |
+ | 3       | -        |
+ | 4       | 1        |
+ | 5       | 2        |
+ | 6       | 3        |
+ | 7       | 4        |
+ | 8       | 5        |
+ | 9       | 6        |
+
+After the known nodes are numbered.
+
+>| COOR id | NUMER id |
+ |:-------:|:--------:|
+ | 1       | 7        |
+ | 2       | 8        |
+ | 3       | 9        |
+ | 4       | 1        |
+ | 5       | 2        |
+ | 6       | 3        |
+ | 7       | 4        |
+ | 8       | 5        |
+ | 9       | 6        |
+
+## The ADRES table
+
+The ADRES table is an  updated ELEM table where the NUMER id are used instead of the COOR id.
+
+
+>| ADRES id | a1 | a2 | a3 |
+ |:--------:|:--:|:--:|:--:|
+ | 1        | 7  | 8  | 5  |
+ | 2        | 8  | 9  | 1  |
+ | 3        | 1  | 2  | 3  |
+ | 4        | 5  | 3  | 4  |
+ | 5        | 5  | 6  | 3  |
+ | 6        | 8  | 6  | 5  |
+ | 7        | 8  | 1  | 6  |
+ | 8        | 6  | 1  | 3  |
 
 ## The variational formulation
 
@@ -63,92 +171,3 @@ You can use a wide variety of elements to divide the surface but the simplest fo
 
 [TO DO]
 * Element Fig
-
-# The mesh
-
-![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/MeshExo.png)
-
-## COOR table
-The first table genrated from the mesh is the COOR table which contains every XY coordinate that will be used to define an element. The [tables handbook](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#coor) has more information on the subject.
-
-The above mesh uses linear elements so COOR will only contain geometrical nodes. If we would have used a quadratic element the table would have listed the non-geometrical nodes or calculation nodes.
-
-| Node id | X   | Y   |
-|:-------:|:---:|:---:|
-| 1       | 0.0 | 0.0 |
-| 2       | 0.5 | 0.0 |
-| 3       | 1.0 | 0.0 |
-| 4       | 1.0 | 0.5 |
-| 5       | 1.0 | 1.0 |
-| 6       | 0.5 | 1.0 |
-| 7       | 0.0 | 1.0 |
-| 8       | 0.0 | 0.5 |
-| 9       | 0.5 | 0.5 |
-> Here the Node id column has been added for clarity and is not a part of the standard table.
-
-## ELEM Table
-
-As mentionned earlier the problem uses linear [triangular element](https://github.com/louischarlespelletier/AVLFEM/wiki/010-Meshing-Tables#linear-2-).
-
-| ELEM id | e1 | e2 | e3 |
-|:-------:|:--:|:--:|:--:|
-| 1       | 1  | 2  | 8  |
-| 2       | 2  | 3  | 4  |
-| 3       | 4  | 5  | 6  |
-| 4       | 8  | 6  | 7  |
-| 5       | 8  | 9  | 6  |
-| 6       | 2  | 9  | 8  |
-| 7       | 2  | 4  | 9  |
-| 8       | 9  | 4  | 6  |
-
-## NUMER
-
-The problem definition already contains known values of T along the edge. Therefore we need to remove them from the linear system of equation. Altought there are a number of ways to do so we find it easier to sort known nodes from unknown nodes. The NUMER table is used for this purpose.
-
-First only the numbered nodes are assigned a new Node Id.
-
-| COOR id | NUMER id |
-|:-------:|:--------:|
-| 1       | -        |
-| 2       | -        |
-| 3       | -        |
-| 4       | 1        |
-| 5       | 2        |
-| 6       | 3        |
-| 7       | 4        |
-| 8       | 5        |
-| 9       | 6        |
-
-After the known nodes are numbered.
-
-| COOR id | NUMER id |
-|:-------:|:--------:|
-| 1       | 7        |
-| 2       | 8        |
-| 3       | 9        |
-| 4       | 1        |
-| 5       | 2        |
-| 6       | 3        |
-| 7       | 4        |
-| 8       | 5        |
-| 9       | 6        |
-
-## ADRES
-The ADRES table is an  updated ELEM table where the NUMER id are used instead of the COOR id.
-
-
-| ADRES id | a1 | a2 | a3 |
-|:--------:|:--:|:--:|:--:|
-| 1        | 7  | 8  | 5  |
-| 2        | 8  | 9  | 1  |
-| 3        | 1  | 2  | 3  |
-| 4        | 5  | 3  | 4  |
-| 5        | 5  | 6  | 3  |
-| 6        | 8  | 6  | 5  |
-| 7        | 8  | 1  | 6  |
-| 8        | 6  | 1  | 3  |
-
-> [TO DO]
-> * Assembling the linear system
-> * Solving for {T} and {S}
-
