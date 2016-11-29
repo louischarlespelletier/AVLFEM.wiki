@@ -48,18 +48,18 @@ There is an array of tables that are needed for the rest of the method.
 
 This table stores all nodes.
 
-| Node id | X   | Y   |
- |:-------:|:---:|:---:|
- | 1       | 0.0 | 0.0 |
- | 2       | 0.5 | 0.0 |
- | 3       | 1.0 | 0.0 |
- | 4       | 1.0 | 0.5 |
- | 5       | 1.0 | 1.0 |
- | 6       | 0.5 | 1.0 |
- | 7       | 0.0 | 1.0 |
- | 8       | 0.0 | 0.5 |
- | 9       | 0.5 | 0.5 |
-> Here the Node id column has been added for clarity and is not a part of the standard table.
+>| Node id | X   | Y   |
+>|:-------:|:---:|:---:|
+>| 1       | 0.0 | 0.0 |
+>| 2       | 0.5 | 0.0 |
+>| 3       | 1.0 | 0.0 |
+>| 4       | 1.0 | 0.5 |
+>| 5       | 1.0 | 1.0 |
+>| 6       | 0.5 | 1.0 |
+>| 7       | 0.0 | 1.0 |
+>| 8       | 0.0 | 0.5 |
+>| 9       | 0.5 | 0.5 |
+>> Here the Node id column has been added for clarity and is not a part of the standard table.
 
 ## The ELEM table
 
