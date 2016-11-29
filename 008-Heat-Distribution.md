@@ -2,22 +2,25 @@ The best way to explain how a PDE is solved using FEM is by doing a practical ap
 
 # The Problem
 
-A simple representation of heat transfer would be that of a heat sink blade as shown bellow.
+A simple representation of heat transfer would be that of a thick heat sink blade as shown bellow.
 
-![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/ProblemDefinition.png)
+> ![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/ProblemDefinition.png)
+>> Heat sink cross section
 
 We want to know the temperature (heat) distribution on the sink if a constant temperature of T<sub>0</sub> is applied at one side and free air surrounds every other side.
 
-# The Heat Equation
+## The Heat Equation
 
-!!! Warning !!! There is a LOT of math involved in FEM so it's harder to understand without any. If you don't want any math you can skip to [the next section](https://github.com/louischarlespelletier/AVLFEM/wiki/008-Heat-Distribution#the-mesh).
+> !!! Warning !!! There is a LOT of math involved in FEM therefore it's quite impossible to explain without any. If you wish the you can skip to [the next section](https://github.com/louischarlespelletier/AVLFEM/wiki/008-Heat-Distribution#the-mesh).
 
-Using the steady state heat distribution as follows.
+As said earlier we want to know the temperature distibution on the cross section surface. The heat distribution equation gives us that as follows.
 
-> ![HeatEquation](http://mathurl.com/jgj9x6m.png)
->> The equation above normally takes into account time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we encourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
+> ![HeatEquation](http://mathurl.com/guozsg3.png)
+[//] : # -\vec{\nabla}\cdot{}(k\vec{\nabla}T)=0
+>> Where T is the temperature and k is the thermal conductivity of the heat sink.
+>>The equation above normally takes into account time dependent variation and other coefficient. For the purpose of clarity these terms have been neglected. For more information we encourage you to [read further](https://en.wikipedia.org/wiki/Heat_equation).
 
-!!! Warning !!! again math is going to get heavy from here.
+
 
 ## The variational formulation
 
