@@ -66,19 +66,19 @@ This table stores all nodes.
 This table stores every elements. The definition of an element is made by refering every geometrical composing that element.
 
 
-| ELEM id | S1 | S2 | S3 |
- |:-------:|:--:|:--:|:--:|
- | 1       | 1  | 2  | 8  |
- | 2       | 2  | 3  | 4  |
- | 3       | 4  | 5  | 6  |
- | 4       | 8  | 6  | 7  |
- | 5       | 8  | 9  | 6  |
- | 6       | 2  | 9  | 8  |
- | 7       | 2  | 4  | 9  |
- | 8       | 9  | 4  | 6  |
-> The table only needs 3 columns because we are using triangular element.
+>| ELEM id | S1 | S2 | S3 |
+>|:-------:|:--:|:--:|:--:|
+>| 1       | 1  | 2  | 8  |
+>| 2       | 2  | 3  | 4  |
+>| 3       | 4  | 5  | 6  |
+>| 4       | 8  | 6  | 7  |
+>| 5       | 8  | 9  | 6  |
+>| 6       | 2  | 9  | 8  |
+>| 7       | 2  | 4  | 9  |
+>| 8       | 9  | 4  | 6  |
+>> The table only needs 3 columns because we are using triangular element.
 
-> A *second* set of column would have been used to refer to the calculation node (e<sub>c</sub>).
+>> A *second* set of column would have been used to refer to the calculation node (e<sub>c</sub>).
 
 ## The NUMER table
 
@@ -88,47 +88,47 @@ We will see later that solving basicly represents solving a linear system of equ
 
 First only the numbered nodes are assigned a new Node Id.
 
-| COOR id | NUMER id |
- |:-------:|:--------:|
- | 1       | -        |
- | 2       | -        |
- | 3       | -        |
- | 4       | 1        |
- | 5       | 2        |
- | 6       | 3        |
- | 7       | 4        |
- | 8       | 5        |
- | 9       | 6        |
+>| COOR id | NUMER id |
+>|:-------:|:--------:|
+>| 1       | -        |
+>| 2       | -        |
+>| 3       | -        |
+>| 4       | 1        |
+>| 5       | 2        |
+>| 6       | 3        |
+>| 7       | 4        |
+>| 8       | 5        |
+>| 9       | 6        |
 
 After the known nodes are numbered.
 
-| COOR id | NUMER id |
- |:-------:|:--------:|
- | 1       | 7        |
- | 2       | 8        |
- | 3       | 9        |
- | 4       | 1        |
- | 5       | 2        |
- | 6       | 3        |
- | 7       | 4        |
- | 8       | 5        |
- | 9       | 6        |
+>| COOR id | NUMER id |
+>|:-------:|:--------:|
+>| 1       | 7        |
+>| 2       | 8        |
+>| 3       | 9        |
+>| 4       | 1        |
+>| 5       | 2        |
+>| 6       | 3        |
+>| 7       | 4        |
+>| 8       | 5        |
+>| 9       | 6        |
 
 ## The ADRES table
 
 The ADRES table is an  updated ELEM table where the NUMER id are used instead of the COOR id.
 
 
-| ADRES id | a1 | a2 | a3 |
- |:--------:|:--:|:--:|:--:|
- | 1        | 7  | 8  | 5  |
- | 2        | 8  | 9  | 1  |
- | 3        | 1  | 2  | 3  |
- | 4        | 5  | 3  | 4  |
- | 5        | 5  | 6  | 3  |
- | 6        | 8  | 6  | 5  |
- | 7        | 8  | 1  | 6  |
- | 8        | 6  | 1  | 3  |
+>| ADRES id | a1 | a2 | a3 |
+>|:--------:|:--:|:--:|:--:|
+>| 1        | 7  | 8  | 5  |
+>| 2        | 8  | 9  | 1  |
+>| 3        | 1  | 2  | 3  |
+>| 4        | 5  | 3  | 4  |
+>| 5        | 5  | 6  | 3  |
+>| 6        | 8  | 6  | 5  |
+>| 7        | 8  | 1  | 6  |
+>| 8        | 6  | 1  | 3  |
 
 ## The variational formulation
 
