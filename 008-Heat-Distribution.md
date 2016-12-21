@@ -2,12 +2,12 @@ The best way to explain how a PDE is solved using FEM is by doing a practical ap
 
 # The Problem
 
-A simple representation of heat transfer would be that of a thick heat sink blade as shown bellow.
+A simple representation of heat transfer would be that of a thick heat sink blade that is heat from the bottom. A cross section of this situation is shown bellow.
 
 > ![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/ProblemDefinition.png)
 >> Heat sink cross section
 
-We want to know the temperature (heat) distribution on the sink if a constant temperature of T<sub>0</sub> is applied at one side and free air surrounds every other side.
+We want to know the temperature (heat) distribution on the gray surface of the cross section when a uniform temperature of T<sub>0</sub> is applied on the bottom and air surrounds the rest of the heat sink.
 
 ## The Heat Equation
 
@@ -35,14 +35,15 @@ In those case it's preferable to evaluate the numerical value on selected coordi
 
 # Discretizing the domain.
 
-The first step is to review our domain and choose where we want to evaluate the temperature. These nodes will be used to build the mesh wich can be seen bellow.
+The first step is to review our domain and choose where we want to evaluate the temperature on the grey surface. These nodes will be used to build the mesh wich can be seen bellow.
 
 > ![HeatSinkProblem](https://github.com/louischarlespelletier/AVLFEM/wiki/Attachments/008-Heat-Sink/MeshExo.png)
 >> The discrete domain
 
 >> values in brackets [] are nodes and values in parentese () are elements.
+>> Nodes [1], [2] and [3] represent the bottom of the heat sink.
 
-There is an array of tables that are needed for the rest of the method.
+There is an array of tables that are needed for the rest of the method. 
 
 ## The COOR table
 
