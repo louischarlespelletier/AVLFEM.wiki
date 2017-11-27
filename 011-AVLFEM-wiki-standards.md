@@ -75,5 +75,5 @@ The folowing code would produce the above equation<sup>[ [2] ](https://github.co
 ```
 
 > # References
-> [1] *IEEE citation Reference*, rev. Sept 9, IEEE, 2009 [online] available from : [IEEE website](https://www.ieee.org/documents/ieeecitationref.pdf)
+> [1] *IEEE citation Reference*, rev. Sept 9, IEEE, 2009 [online] available from : [IEEE website](https://www.ieee.org/documents/ieeecitationref.pdf) \
 > [2] [online] available from : [MathURL](http://mathurl.com/)

@@ -11,10 +11,10 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="600"
    height="400"
-   viewBox="0 0 600.00001 400.00001"
+   viewBox="0 0 600 400"
    id="svg2"
    version="1.1"
-   inkscape:version="0.91 r13725"
+   inkscape:version="0.92.0 r15299"
    sodipodi:docname="MeshExo.svg">
   <defs
      id="defs4" />
@@ -26,8 +26,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2"
-     inkscape:cx="268.88157"
-     inkscape:cy="204.80488"
+     inkscape:cx="257.88157"
+     inkscape:cy="224.80488"
      inkscape:document-units="px"
      inkscape:current-layer="svg2"
      showgrid="false"
@@ -37,10 +37,10 @@
      inkscape:snap-object-midpoints="true"
      inkscape:snap-midpoints="false"
      inkscape:object-nodes="true"
-     inkscape:window-width="1440"
-     inkscape:window-height="851"
-     inkscape:window-x="0"
-     inkscape:window-y="1"
+     inkscape:window-width="1920"
+     inkscape:window-height="1001"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
      inkscape:window-maximized="1" />
   <metadata
      id="metadata7">
@@ -52,10 +52,10 @@
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
         <dc:title></dc:title>
         <cc:license
-           rdf:resource="http://creativecommons.org/licenses/by-nc/3.0/" />
+           rdf:resource="http://creativecommons.org/licenses/by-nc/4.0/" />
       </cc:Work>
       <cc:License
-         rdf:about="http://creativecommons.org/licenses/by-nc/3.0/">
+         rdf:about="http://creativecommons.org/licenses/by-nc/4.0/">
         <cc:permits
            rdf:resource="http://creativecommons.org/ns#Reproduction" />
         <cc:permits
@@ -75,14 +75,14 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(0,-652.36216)" />
+     transform="translate(0,-677.36215)" />
   <path
      sodipodi:type="star"
      style="fill:#0000ff;fill-opacity:0;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="path4146"
      sodipodi:sides="5"
      sodipodi:cx="136.37059"
-     sodipodi:cy="115.13698"
+     sodipodi:cy="90.136986"
      sodipodi:r1="205.15051"
      sodipodi:r2="102.57526"
      sodipodi:arg1="0.74708939"
@@ -90,17 +90,17 @@
      inkscape:flatsided="false"
      inkscape:rounded="0"
      inkscape:randomized="0"
-     d="M 286.88332,254.53803 156.28533,215.76047 50.303305,301.36038 46.825958,165.17139 -67.334643,90.828321 61.114226,45.436456 96.541118,-86.109999 179.40423,22.025277 315.45986,15.068163 238.22321,127.2913 Z"
+     d="M 286.88332,229.53803 156.28533,190.76047 50.303305,276.36039 46.825958,140.1714 -67.334643,65.828329 61.114226,20.436463 96.541118,-111.10999 179.40423,-2.9747159 315.45986,-9.9318298 238.22321,102.29131 Z"
      inkscape:transform-center-x="12.307985"
      inkscape:transform-center-y="-7.5117883" />
   <g
      id="g4186"
-     transform="translate(60.714286,-17.142857)">
+     transform="translate(60.714286,-42.142848)">
     <path
        sodipodi:nodetypes="ccccc"
        inkscape:connector-curvature="0"
        id="path4166"
-       d="m 122.14286,77.142857 0,235.000003 214.28571,0 0,-235.000003 z"
+       d="M 122.14286,77.142857 V 312.14286 H 336.42857 V 77.142857 Z"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="ccccc"
@@ -111,30 +111,31 @@
     <path
        inkscape:connector-curvature="0"
        id="path4180"
-       d="m 229.28571,77.142857 0,235.000003"
+       d="M 229.28571,77.142857 V 312.14286"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        inkscape:connector-curvature="0"
        id="path4184"
-       d="m 122.14286,194.64286 214.28571,0"
+       d="M 122.14286,194.64286 H 336.42857"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
   </g>
   <flowRoot
      xml:space="preserve"
      id="flowRoot4192"
-     style="fill:black;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:sans-serif;font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;letter-spacing:0px;word-spacing:0px;"><flowRegion
+     style="font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     transform="translate(0,-24.999991)"><flowRegion
        id="flowRegion4194"><rect
          id="rect4196"
          width="122.14286"
          height="85"
          x="63.57143"
          y="165"
-         style="font-size:11.25px;" /></flowRegion><flowPara
-       id="flowPara4198"></flowPara></flowRoot>  <flowRoot
+         style="font-size:11.25px" /></flowRegion><flowPara
+       id="flowPara4198" /></flowRoot>  <flowRoot
      xml:space="preserve"
      id="flowRoot4200"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(186,-50)"><flowRegion
+     transform="translate(186,-74.999991)"><flowRegion
        id="flowRegion4202"><rect
          id="rect4204"
          width="21"
@@ -144,7 +145,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4206"
        style="font-size:11.25px">(1)</flowPara></flowRoot>  <flowRoot
-     transform="translate(226,-100)"
+     transform="translate(226,-124.99999)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4208"
      xml:space="preserve"><flowRegion
@@ -160,7 +161,7 @@
      xml:space="preserve"
      id="flowRoot4216"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(294,-99)"><flowRegion
+     transform="translate(294,-123.99999)"><flowRegion
        id="flowRegion4218"><rect
          id="rect4220"
          width="21"
@@ -170,7 +171,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4222"
        style="font-size:11.25px">(7)</flowPara></flowRoot>  <flowRoot
-     transform="translate(292,-179)"
+     transform="translate(292,-203.99999)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4224"
      xml:space="preserve"><flowRegion
@@ -186,7 +187,7 @@
      xml:space="preserve"
      id="flowRoot4232"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(227,-176)"><flowRegion
+     transform="translate(227,-200.99999)"><flowRegion
        id="flowRegion4234"><rect
          id="rect4236"
          width="21"
@@ -196,7 +197,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4238"
        style="font-size:11.25px">(5)</flowPara></flowRoot>  <flowRoot
-     transform="translate(192,-222)"
+     transform="translate(192,-246.99999)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4240"
      xml:space="preserve"><flowRegion
@@ -212,7 +213,7 @@
      xml:space="preserve"
      id="flowRoot4248"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(332,-226)"><flowRegion
+     transform="translate(332,-250.99999)"><flowRegion
        id="flowRegion4250"><rect
          id="rect4252"
          width="21"
@@ -222,7 +223,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4254"
        style="font-size:11.25px">(3)</flowPara></flowRoot>  <flowRoot
-     transform="translate(336,-50)"
+     transform="translate(336,-74.999991)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4256"
      xml:space="preserve"><flowRegion
@@ -235,7 +236,7 @@
          id="rect4260" /></flowRegion><flowPara
        style="font-size:11.25px"
        id="flowPara4262">(2)</flowPara></flowRoot>  <flowRoot
-     transform="translate(294,-177)"
+     transform="translate(294,-201.99999)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4264"
      xml:space="preserve"><flowRegion
@@ -250,18 +251,19 @@
        id="flowPara4270">(8)</flowPara></flowRoot>  <flowRoot
      xml:space="preserve"
      id="flowRoot4291"
-     style="fill:black;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:sans-serif;font-style:normal;font-weight:normal;font-size:40px;line-height:125%;letter-spacing:0px;word-spacing:0px"><flowRegion
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     transform="translate(0,-24.999991)"><flowRegion
        id="flowRegion4293"><rect
          id="rect4295"
          width="129.40054"
          height="111.72287"
          x="41.012192"
          y="34.425793" /></flowRegion><flowPara
-       id="flowPara4297"></flowPara></flowRoot>  <flowRoot
+       id="flowPara4297" /></flowRoot>  <flowRoot
      xml:space="preserve"
      id="flowRoot4299"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(143.91674,-261.59798)"><flowRegion
+     transform="translate(143.91674,-286.59797)"><flowRegion
        id="flowRegion4301"><rect
          id="rect4303"
          width="21"
@@ -271,7 +273,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4305"
        style="font-size:11.25px">[7]</flowPara></flowRoot>  <flowRoot
-     transform="translate(136.84567,-137.14719)"
+     transform="translate(136.84567,-162.14718)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4307"
      xml:space="preserve"><flowRegion
@@ -287,7 +289,7 @@
      xml:space="preserve"
      id="flowRoot4315"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(141.08831,-9.8679694)"><flowRegion
+     transform="translate(141.08831,-34.86796)"><flowRegion
        id="flowRegion4317"><rect
          id="rect4319"
          width="21"
@@ -297,7 +299,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4321"
        style="font-size:11.25px">[1]</flowPara></flowRoot>  <flowRoot
-     transform="translate(256.34672,-5.6253287)"
+     transform="translate(256.34672,-30.62532)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4323"
      xml:space="preserve"><flowRegion
@@ -313,7 +315,7 @@
      xml:space="preserve"
      id="flowRoot4331"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(378.22645,-8.4537558)"><flowRegion
+     transform="translate(378.22645,-33.453747)"><flowRegion
        id="flowRegion4333"><rect
          id="rect4335"
          width="21"
@@ -323,7 +325,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4337"
        style="font-size:11.25px">[3]</flowPara></flowRoot>  <flowRoot
-     transform="translate(380.79752,-136.44008)"
+     transform="translate(380.79752,-161.44007)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4339"
      xml:space="preserve"><flowRegion
@@ -339,7 +341,7 @@
      xml:space="preserve"
      id="flowRoot4347"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(377.55488,-262.30509)"><flowRegion
+     transform="translate(377.55488,-287.30508)"><flowRegion
        id="flowRegion4349"><rect
          id="rect4351"
          width="21"
@@ -349,7 +351,7 @@
          ry="0" /></flowRegion><flowPara
        id="flowPara4353"
        style="font-size:11.25px">[5]</flowPara></flowRoot>  <flowRoot
-     transform="translate(270.31729,-143.87511)"
+     transform="translate(270.31729,-168.8751)"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      id="flowRoot4355"
      xml:space="preserve"><flowRegion
@@ -365,7 +367,7 @@
      xml:space="preserve"
      id="flowRoot4363"
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     transform="translate(259.38226,-265.6188)"><flowRegion
+     transform="translate(259.38226,-290.61879)"><flowRegion
        id="flowRegion4365"><rect
          id="rect4367"
          width="21"
@@ -378,11 +380,11 @@
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="path4371"
      cx="182.85715"
-     cy="60"
+     cy="35.000008"
      r="1.5" />
   <circle
      r="1.5"
-     cy="60"
+     cy="35.000008"
      cx="290"
      id="circle4373"
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none" />
@@ -390,11 +392,11 @@
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="circle4375"
      cx="397.14285"
-     cy="60"
+     cy="35.000008"
      r="1.5" />
   <circle
      r="1.5"
-     cy="177.5"
+     cy="152.50002"
      cx="397.14285"
      id="circle4377"
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none" />
@@ -402,11 +404,11 @@
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="circle4379"
      cx="397.14285"
-     cy="295"
+     cy="270"
      r="1.5" />
   <circle
      r="1.5"
-     cy="295"
+     cy="270"
      cx="290"
      id="circle4381"
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none" />
@@ -414,10 +416,10 @@
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="circle4383"
      cx="182.85715"
-     cy="295"
+     cy="270"
      r="1.5" />
   <circle
-     cy="177.5"
+     cy="152.50002"
      cx="182.85715"
      id="circle4385"
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
@@ -427,5 +429,5 @@
      style="fill:#000000;fill-opacity:1;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none"
      id="circle4387"
      cx="290"
-     cy="177.5" />
+     cy="152.50002" />
 </svg>

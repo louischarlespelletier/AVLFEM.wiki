@@ -1,6 +1,8 @@
 The Handbooks are wiki pages dedicated to documenting the methods and theory driving AVL_FEM.
 
-## File formats
+## Geometry Handling
+
+[AVL Python geometry](https://github.com/louischarlespelletier/AVLFEM/wiki/012-GeometryDictionaries)
 
 [.STEP file format](https://github.com/louischarlespelletier/AVLFEM/wiki/009-.STEP-File-Format)
 
