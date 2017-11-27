@@ -48,5 +48,5 @@ A line segment would look as follows:
 >```python
 >'s1': {'Type': 'line', 'p0': [0.0, 0.0],  'p1': [0.25, 0.0]}
 >```
-A list of supported segments and their definition can be found in the [AVL_PREP_init](https://github.com/louischarlespelletier/AVLFEM/wiki/014-AVL_PREP_init_package##Supported_curves)
+A list of supported segments and their definition can be found in the [AVL_PREP_init](https://github.com/louischarlespelletier/AVLFEM/wiki/014-AVL_PREP_init_package##Suported_curves)
 package documentation
